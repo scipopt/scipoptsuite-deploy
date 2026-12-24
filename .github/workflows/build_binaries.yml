@@ -100,7 +100,7 @@ jobs:
               echo "Use cached dependncies?: ${{github.event.inputs.use_cached_dependencies}}"
 
     macos-arm-build-binaries:
-        runs-on: macos-14
+        runs-on: macos-15
         if: github.event.inputs.macos == 'true'
         steps:
             - uses: actions/checkout@v4
