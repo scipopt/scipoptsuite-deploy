@@ -41,17 +41,17 @@ on:
                 type: string
                 description: SCIP version to use
                 required: true
-                default: "10.1.0"
+                default: "10.1.1"
             soplex_version:
                 type: string
                 description: Soplex version to use
                 required: true
-                default: "8.1.0"
+                default: "8.1.1"
             ipopt_version:
                 type: string
                 description: IPOPT version to use
                 required: true
-                default: "3.14.19"
+                default: "3.14.20"
             linux:
                 type: boolean
                 description: Build for Linux (Intel and ARM)
